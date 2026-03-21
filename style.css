@@ -1,0 +1,70 @@
+html {
+    background-color: rgb(103, 140, 35);
+}
+body {
+    background-color: rgb(245, 245, 234);
+}
+
+section img {
+    width: 20%;
+    height: auto;
+}
+
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(187, 214, 135);
+    margin-bottom: 0;
+}
+
+main {
+    background-color: rgb(155, 189, 93);
+}
+
+.name {
+    font-size: 40px;
+    margin: 15px 5px;
+}
+
+.hobbies {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 5%;
+}
+
+.preimages {
+    text-align: center;
+}
+
+.images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(141, 176, 75);
+    height: 100px;
+}
+
+
+
